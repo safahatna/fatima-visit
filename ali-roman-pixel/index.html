@@ -172,6 +172,27 @@
   .brothers-link:hover{background:rgba(167,139,250,.25);border-color:var(--violet);color:var(--ink)}
 
 
+
+  /* ---------- family map ---------- */
+  .family-intro{color:var(--muted);margin:0 auto 22px;max-width:600px}
+  .family-members{list-style:none;margin:0;padding:0;display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;text-align:center}
+  .family-member{background:rgba(21,8,38,.35);border:1px solid var(--line);
+    border-radius:20px;padding:22px 18px 20px}
+  .family-member.is-current{border-color:var(--violet);
+    box-shadow:0 0 0 1px var(--violet),0 14px 34px -18px rgba(0,0,0,.7)}
+  .member-swatch{display:block;width:34px;height:34px;border-radius:10px;margin:0 auto 10px;
+    border:1px solid rgba(255,255,255,.5)}
+  .member-name{font-family:"Amiri",serif;font-weight:700;font-size:1.55rem;
+    color:var(--ink);line-height:1.6}
+  .member-badge{display:inline-block;margin-top:2px;padding:1px 14px;border-radius:999px;
+    background:rgba(167,139,250,.22);border:1px solid var(--violet);
+    color:var(--accent);font-size:.9rem;font-weight:600}
+  .member-meta{color:var(--muted);font-size:1rem;margin-top:10px;line-height:1.9}
+  .family-member .brothers-link{margin-top:14px}
+  .family-distance{margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+  .family-distance p{color:var(--muted);margin:0 auto 4px;max-width:600px}
+
   /* ---------- join the family map ---------- */
   .join-btn{display:inline-block;margin-top:14px;background:transparent;color:var(--accent);
     border:1px solid var(--violet);border-radius:999px;padding:8px 30px;font-size:1.05rem;
@@ -260,23 +281,44 @@
   </section>
 
 
-  <section class="reveal" aria-labelledby="brothers-h">
-    <h2 id="brothers-h">بكسلان في سديم واحد</h2>
+  <section class="reveal" aria-labelledby="family-h">
+    <h2 id="family-h">خريطة العائلة</h2>
     <div class="rule"></div>
     <div class="brothers-card">
-      <p>في الصورة نفسها يسكن بكسل أخيه محمد رضا أيضًا. بين البكسلين مسافة مستقيمة قدرها تقريبًا</p>
-      <div class="brothers-dist">7,513</div>
-      <div class="brothers-unit">بكسلًا في الصورة</div>
-      <div class="brothers-meta">
-        <span>أفقيًا <b class="mono">1,118</b> بكسل</span>
-        <span>عموديًا <b class="mono">7,429</b> بكسل</span>
-        <span>نحو <b class="mono">14%</b> من قطر الصورة الكاملة</span>
+      <p class="family-intro">كل فرد من العائلة يتبنى بكسلًا من صورة سديم كارينا ينضم إلى هذه الخريطة، وتُسوّى له صفحة خاصة به. المسجّلون حتى الآن:</p>
+      <!-- أعضاء خريطة العائلة: لإضافة عضو جديد انسخ بطاقة عضو وعدّل الاسم واللون والإحداثيات والرابط -->
+      <ul class="family-members">
+        <!-- عضو: محمد رضا -->
+        <li class="family-member" data-member="mohammed-roman-pixel">
+          <span class="member-swatch" style="background:#5D676E" aria-hidden="true"></span>
+          <div class="member-name">بكسل محمد رضا</div>
+          <div class="member-meta">
+            <div>الإحداثيات <b class="mono">[10309, 10449]</b></div>
+            <div>لونه <b>Dim Gray</b> <span class="mono">#5D676E</span></div>
+          </div>
+          <a class="brothers-link" href="../mohammed-roman-pixel/">زيارة صفحة بكسل محمد رضا</a>
+        </li>
+        <!-- عضو: علي -->
+        <li class="family-member is-current" data-member="ali-roman-pixel">
+          <span class="member-swatch" style="background:#A79A79" aria-hidden="true"></span>
+          <div class="member-name">بكسل علي</div>
+          <div class="member-meta">
+            <div>الإحداثيات <b class="mono">[9191, 17878]</b></div>
+            <div>لونه <b>Rosy Brown</b> <span class="mono">#A79A79</span></div>
+          </div>
+          <span class="member-badge">أنت هنا</span>
+        </li>
+      </ul>
+      <div class="family-distance">
+        <p>بين بكسل محمد رضا وبكسل علي مسافة مستقيمة قدرها تقريبًا</p>
+        <div class="brothers-dist">7,513</div>
+        <div class="brothers-unit">بكسلًا في الصورة</div>
+        <div class="brothers-meta">
+          <span>أفقيًا <b class="mono">1,118</b> بكسل</span>
+          <span>عموديًا <b class="mono">7,429</b> بكسل</span>
+          <span>نحو <b class="mono">14%</b> من قطر الصورة الكاملة</span>
+        </div>
       </div>
-      <div class="brothers-meta">
-        <span>بكسل محمد رضا <b class="mono">[10309, 10449]</b></span>
-        <span><span class="swatch" style="background:#5D676E"></span>لونه <b>Dim Gray</b> <span class="mono">#5D676E</span></span>
-      </div>
-      <a class="brothers-link" href="../mohammed-roman-pixel/">زوروا صفحة بكسل محمد رضا</a>
       <div class="join-alert">
         <p>تنبيه: لازم أولًا تدخل موقع NASA وتتبنى بكسلَك وتحصل على شهادتك، وبعدها ارفع الشهادة من الزر تحت.</p>
         <a class="join-nasa" href="https://science.nasa.gov/mission/roman-space-telescope/adopt-a-pixel/" target="_blank" rel="noopener">تبنَّ بكسلَك من موقع NASA</a>
