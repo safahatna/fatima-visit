@@ -175,31 +175,9 @@
   /* ---------- join the family map ---------- */
   .join-btn{display:inline-block;margin-top:14px;background:transparent;color:var(--accent);
     border:1px solid var(--violet);border-radius:999px;padding:8px 30px;font-size:1.05rem;
-    font-weight:600;cursor:pointer;transition:all .3s ease}
+    font-weight:600;cursor:pointer;text-decoration:none;transition:all .3s ease}
   .join-btn:hover{background:rgba(167,139,250,.18);color:var(--ink)}
   .join-note{color:var(--faint);font-size:.95rem;margin:14px auto 0;max-width:520px}
-  dialog.join-dialog{border:1px solid var(--line);border-radius:26px;background:#221043;color:var(--ink);
-    width:min(92vw,480px);padding:30px 28px;box-shadow:0 34px 90px -30px rgba(0,0,0,.8);text-align:center}
-  dialog.join-dialog::backdrop{background:rgba(10,4,24,.72);backdrop-filter:blur(3px)}
-  .join-dialog h3{font-family:"Amiri",serif;font-size:1.9rem;margin:0 0 8px;color:#fdf7ef}
-  .join-dialog p{color:var(--muted);margin:0 auto 14px;max-width:400px}
-  .join-alert{border:1px solid var(--violet);border-radius:18px;background:rgba(167,139,250,.14);
-    padding:14px 16px;margin:0 auto 16px;max-width:400px}
-  .join-dialog .join-alert p{color:var(--ink);font-weight:600;margin:0 auto 10px}
-  .join-nasa{display:inline-block;color:var(--accent);border:1px solid var(--violet);
-    border-radius:999px;padding:6px 22px;font-weight:600;text-decoration:none;transition:all .3s ease}
-  .join-nasa:hover{background:rgba(167,139,250,.22);color:var(--ink)}
-  .join-dialog label{display:block;text-align:right;color:var(--muted);margin:16px 0 6px}
-  .join-dialog input{width:100%;border:1px solid var(--line);border-radius:14px;background:rgba(48,30,92,.55);
-    color:var(--ink);padding:11px 16px;font-size:1.05rem;font-family:inherit}
-  .join-dialog input:focus{outline:2px solid var(--violet);outline-offset:1px}
-  .join-send{display:inline-block;margin-top:20px;background:var(--violet-deep);color:#fff;
-    border:1px solid var(--violet-deep);border-radius:999px;padding:9px 34px;font-size:1.05rem;
-    font-weight:600;text-decoration:none;transition:all .3s ease}
-  .join-send:hover{background:rgba(167,139,250,.25);border-color:var(--violet);color:var(--ink)}
-  .join-close{display:block;margin:14px auto 0;background:none;border:none;color:var(--faint);
-    font-size:1rem;cursor:pointer;padding:6px 14px}
-  .join-close:hover{color:var(--ink)}
 
   footer{text-align:center;padding:80px 22px 60px}
   .foot-pixel{width:16px;height:16px;border-radius:4px;background:var(--pixel);border:2px solid #fff;
@@ -299,7 +277,11 @@
         <span><span class="swatch" style="background:#5D676E"></span>لونه <b>Dim Gray</b> <span class="mono">#5D676E</span></span>
       </div>
       <a class="brothers-link" href="../mohammed-roman-pixel/">زوروا صفحة بكسل محمد رضا</a>
-      <button class="join-btn" id="joinBtn" type="button">أضف بكسلَك إلى خريطتنا</button>
+      <div class="join-alert">
+        <p>تنبيه: لازم أولًا تدخل موقع NASA وتتبنى بكسلَك وتحصل على شهادتك، وبعدها ارفع الشهادة من الزر تحت.</p>
+        <a class="join-nasa" href="https://science.nasa.gov/mission/roman-space-telescope/adopt-a-pixel/" target="_blank" rel="noopener">تبنَّ بكسلَك من موقع NASA</a>
+      </div>
+      <a class="join-btn" href="https://tally.so/r/RWzvA9" target="_blank" rel="noopener">أضف بكسلَك إلى خريطتنا</a>
       <p class="join-note">كل بكسل جديد من العائلة ينضم إلى الخريطة، وتُسوّى لصاحبه صفحة خاصة مثل صفحتي محمد رضا وعلي.</p>
     </div>
   </section>
@@ -549,37 +531,5 @@
 })();
 </script>
 
-<dialog class="join-dialog" id="joinDialog" aria-labelledby="join-h">
-  <h3 id="join-h">أضف بكسلَك إلى خريطتنا</h3>
-  <div class="join-alert">
-    <p>تنبيه: لازم أولًا تدخل موقع NASA وتتبنى بكسلَك وتحصل على شهادتك، وبعدها ارجع هنا وارسل الشهادة.</p>
-    <a class="join-nasa" href="https://science.nasa.gov/mission/roman-space-telescope/adopt-a-pixel/" target="_blank" rel="noopener">تبنَّ بكسلَك من موقع NASA</a>
-  </div>
-  <p>اكتب اسمك، واضغط زر الإرسال. بيفتح لك البريد برسالة جاهزة، أرفق فيها صورة شهادة بكسلِك من تطبيق البريد نفسه ثم أرسلها، ونضيف بكسلَك إلى خريطة العائلة ونسوّي لك صفحة خاصة.</p>
-  <label for="joinName">اسمك كما في الشهادة</label>
-  <input id="joinName" type="text" autocomplete="name" placeholder="مثال: Ali AL-RUWAIE" />
-  <a class="join-send" id="joinSend" href="mailto:mohammed-muse@inkboxmail.com?subject=%D8%B4%D9%87%D8%A7%D8%AF%D8%A9%20%D8%A8%D9%83%D8%B3%D9%84%20%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%D9%84%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D8%A6%D9%84%D8%A9">إرسال الشهادة بالبريد</a>
-  <button class="join-close" id="joinClose" type="button">إغلاق</button>
-</dialog>
-<script>
-(function(){
-  var dlg=document.getElementById('joinDialog'),
-      btn=document.getElementById('joinBtn'),
-      close=document.getElementById('joinClose'),
-      name=document.getElementById('joinName'),
-      send=document.getElementById('joinSend');
-  if(!dlg||!btn) return;
-  function update(){
-    var n=name.value.trim();
-    var body='السلام عليكم،\n\nأبغى أضيف بكسلِي إلى خريطة العائلة.\nاسمي كما في الشهادة: '+(n||'(اكتب اسمك هنا)')+'\n\nمرفقة صورة شهادة البكسل.';
-    send.href='mailto:mohammed-muse@inkboxmail.com?subject='+encodeURIComponent('شهادة بكسل جديدة لخريطة العائلة')+'&body='+encodeURIComponent(body);
-  }
-  btn.addEventListener('click',function(){ update(); if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open',''); });
-  close.addEventListener('click',function(){ dlg.close(); });
-  name.addEventListener('input',update);
-  dlg.addEventListener('click',function(e){ if(e.target===dlg) dlg.close(); });
-  update();
-})();
-</script>
 </body>
 </html>
