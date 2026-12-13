@@ -183,6 +183,12 @@
   dialog.join-dialog::backdrop{background:rgba(10,4,24,.72);backdrop-filter:blur(3px)}
   .join-dialog h3{font-family:"Amiri",serif;font-size:1.9rem;margin:0 0 8px;color:#fdf7ef}
   .join-dialog p{color:var(--muted);margin:0 auto 14px;max-width:400px}
+  .join-alert{border:1px solid var(--violet);border-radius:18px;background:rgba(167,139,250,.14);
+    padding:14px 16px;margin:0 auto 16px;max-width:400px}
+  .join-dialog .join-alert p{color:var(--ink);font-weight:600;margin:0 auto 10px}
+  .join-nasa{display:inline-block;color:var(--accent);border:1px solid var(--violet);
+    border-radius:999px;padding:6px 22px;font-weight:600;text-decoration:none;transition:all .3s ease}
+  .join-nasa:hover{background:rgba(167,139,250,.22);color:var(--ink)}
   .join-dialog label{display:block;text-align:right;color:var(--muted);margin:16px 0 6px}
   .join-dialog input{width:100%;border:1px solid var(--line);border-radius:14px;background:rgba(48,30,92,.55);
     color:var(--ink);padding:11px 16px;font-size:1.05rem;font-family:inherit}
@@ -545,6 +551,10 @@
 
 <dialog class="join-dialog" id="joinDialog" aria-labelledby="join-h">
   <h3 id="join-h">أضف بكسلَك إلى خريطتنا</h3>
+  <div class="join-alert">
+    <p>تنبيه: لازم أولًا تدخل موقع NASA وتتبنى بكسلَك وتحصل على شهادتك، وبعدها ارجع هنا وارسل الشهادة.</p>
+    <a class="join-nasa" href="https://science.nasa.gov/mission/roman-space-telescope/adopt-a-pixel/" target="_blank" rel="noopener">تبنَّ بكسلَك من موقع NASA</a>
+  </div>
   <p>اكتب اسمك، واضغط زر الإرسال. بيفتح لك البريد برسالة جاهزة، أرفق فيها صورة شهادة بكسلِك من تطبيق البريد نفسه ثم أرسلها، ونضيف بكسلَك إلى خريطة العائلة ونسوّي لك صفحة خاصة.</p>
   <label for="joinName">اسمك كما في الشهادة</label>
   <input id="joinName" type="text" autocomplete="name" placeholder="مثال: Ali AL-RUWAIE" />
